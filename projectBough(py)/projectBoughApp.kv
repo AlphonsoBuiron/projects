@@ -1,0 +1,56 @@
+BoughScreen:
+
+<BoughScreen>:
+
+    RelativeLayout:
+        canvas:
+            Color:
+                rgba: .8, 0, 0,.8
+            Rectangle: 
+                size: self.size
+
+
+    BoxLayout:
+        orientation: 'vertical'
+        padding: '10dp'
+        # Upperframe
+
+        BoxLayout:
+            # orientation: 'horizontal'
+            padding: '10dp'
+            size_hint: 1, None
+            height: '20dp'
+            background_color: .8, 0, 0, .8
+            spacing: '5dp'
+
+            Button:
+                size_hint: None, 1
+                width: '70dp'
+                text: '/info/'
+                background_color: .8, 0, 0, .8
+            Button:
+                size_hint: None, 1
+                width: '70dp'
+                text: 'Bough'
+                background_color: .8, 0, 0, .8
+            Button:
+                background_color: .8, 0, 0, .8
+            Button:
+                size_hint: None, 1
+                width: '50dp'
+                font_name: 'fonts/Lcd.ttf'
+                text: root.your_time
+                background_color: .8, 0, 0, .8
+
+        # Lowerframe
+
+        BoxLayout:
+            # orientation: 'horizontal'
+            padding: '10dp'
+            ToggleButton:
+                font_size: '50dp'
+                color: .4, 0, 0, .8
+                text: 'B O U G H'
+                background_normal: 'normal_JE.jpeg'
+                background_down: 'down_JE.jpeg'
+                # on_press: root.activateBough()
